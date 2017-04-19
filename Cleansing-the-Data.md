@@ -1,0 +1,1 @@
+The raw data we have is not always be used directly. There is lot of cleansing required before we apply alogorithms
